@@ -23,7 +23,7 @@ Codeigniter merupakan perangkat lunak dengan sumber daya terbuka (open source) y
 Instalasi Uikit
 Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membuat elemen-elemen desain seperti card dan layout. Uikit menyediakan file CSS dan Javascript yang dapat kita integrasikan pada project Codeigniter. Berikut ini adalah langkah untuk mengintegrasikan Uikit kedalam Codeigniter:
 
-Unduh Uikit dari web resmi. Versi yang kita gunakan adalah Uikit Versi 3.
+Unduh [Uikit](https://getuikit.com/) dari web resmi. Versi yang kita gunakan adalah Uikit Versi 3.
 Buat folder pada proyek Codeigniter dengan nama `vendor.` Simpan folder CSS dan JS dari Uikit kedalam folder `vendor/uikit/.`
 Buka file `application/config/autoload.php` dan cari baris kode `$autoload['helper']=array().` Update menjadi `$autoload['helper']=array('url')` agar fungsi-fungsi berkaitan dengan URL dan URI dapat berfungsi seperti `base_url().`
 Buat file `application/views/visin.php` dan isi dengan kode berikut;
