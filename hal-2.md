@@ -30,4 +30,17 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 ![image](https://user-images.githubusercontent.com/64056842/79863841-a3bb8d00-8402-11ea-97fa-677284e1c38a.png)
 5. Buat file `application/controllers/Visin.php` dan isi dengan kode dibawah ini. Fungsi `$this->load->view('visin');` akan menampilkan view ke file `views/visin.php.`
 ![image](https://user-images.githubusercontent.com/64056842/79864562-d9ad4100-8403-11ea-8cec-6db9f9b9871b.png)
+6. Update file `application/config/routes.php`. Cari baris kode yang berisi `$route['default_controller'] = 'welcome';` dan ganti menjadi `$route['default_controller'] = 'visin';`. Ini akan membuat default controller mengarah ke `Visin.php` sehingga saat diakses melalui browser `localhost/visin-gcharts` maka akan mengarah ke halaman visin.
+7. Yeah! Uikit sudah berhasil dipasang di Codeigniter. Kode pada langkah 4 akan membuat spinner yang berada di tengah halaman.
+![image](https://user-images.githubusercontent.com/64056842/80674028-fa982500-8ada-11ea-9af3-3439475bf6d3.png)
+
+## Instalasi Google Charts
+Google Charts merupakan framework visualisasi data. Berisi grafik-grafik yang dapat digunakan secara mudah untuk memvisualkan data. Google Charts tidak menyediakan file-file yang harus disimpan dalam file lokal kita, tapi menyediakan tautan librari yang dapat diintegrasikan kedalam proyek Codeigniter. Ikuti langkah berikut untuk memasang Google Charts kedalam Codeigniter.
+
+1. Lampirkan tautan librari Javascript pada elemen `head`. Update file `application/views/visin.php:`
+![image](https://user-images.githubusercontent.com/64056842/80674242-801bd500-8adb-11ea-98ef-3b3ca01cc2ab.png)
+2. Buat sample grafik berikut ini untuk memeriksa apakah librari sudah berhasil diintegrasikan kedalam Codeigniter. Update file `application/views/visin.php`
+![image](https://user-images.githubusercontent.com/64056842/80674429-06381b80-8adc-11ea-9a81-eae4fa9091e3.png)
+3. Akses melalui `localhost/visin-gcharts`. Yups! Visualisasi pertama kita berhasil ditampilkan.
+![image](https://user-images.githubusercontent.com/64056842/80674505-43041280-8adc-11ea-8d4c-b5965ffa6a4c.png)
 
